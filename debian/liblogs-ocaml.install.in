@@ -1,0 +1,5 @@
+@OCamlStdlibDir@/*/META
+@OCamlStdlibDir@/*/*.cma
+OPT: @OCamlStdlibDir@/*/*.cmxs
+@OCamlStdlibDir@/*/*/*.cma
+OPT: @OCamlStdlibDir@/*/*/*.cmxs

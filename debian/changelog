@@ -1,5 +1,34 @@
-template-repository (1.0-1) unstable; urgency=medium
+ocaml-logs (0.9.0-1) unstable; urgency=medium
 
-  * Initial release
+  * New upstream release
 
- -- Tsic404 <liuheng@deepin.org>  Sat, 28 Jan 2023 13:46:49 +0800
+ -- Stéphane Glondu <glondu@debian.org>  Thu, 14 Aug 2025 15:05:37 +0200
+
+ocaml-logs (0.8.0-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Stéphane Glondu <glondu@debian.org>  Fri, 21 Mar 2025 10:07:52 +0100
+
+ocaml-logs (0.7.0-3) unstable; urgency=medium
+
+  [ Stéphane Glondu ]
+  * Depend on ocaml instead of transitional ocaml-nox
+  * Bump Standards-Version to 4.6.2
+
+  [ Debian Janitor ]
+  * Use secure URI in Homepage field.
+
+ -- Stéphane Glondu <glondu@debian.org>  Sun, 10 Sep 2023 05:34:03 +0200
+
+ocaml-logs (0.7.0-2) unstable; urgency=medium
+
+  * Build with cmdliner and fmt
+
+ -- Stéphane Glondu <glondu@debian.org>  Sat, 04 Dec 2021 13:19:17 +0100
+
+ocaml-logs (0.7.0-1) unstable; urgency=medium
+
+  * Initial release (Closes: #1000749)
+
+ -- Stéphane Glondu <glondu@debian.org>  Sun, 28 Nov 2021 13:55:21 +0100
