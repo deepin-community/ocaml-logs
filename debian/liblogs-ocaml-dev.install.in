@@ -1,0 +1,14 @@
+@OCamlStdlibDir@/*/opam
+@OCamlStdlibDir@/*/*.ml*
+@OCamlStdlibDir@/*/*.cmi
+@OCamlStdlibDir@/*/*.cmt*
+OPT: @OCamlStdlibDir@/*/*.cmx
+OPT: @OCamlStdlibDir@/*/*.cmxa
+OPT: @OCamlStdlibDir@/*/*.a
+@OCamlStdlibDir@/*/*/*.ml*
+@OCamlStdlibDir@/*/*/*_ml
+@OCamlStdlibDir@/*/*/*.cmi
+@OCamlStdlibDir@/*/*/*.cmt*
+OPT: @OCamlStdlibDir@/*/*/*.cmx
+OPT: @OCamlStdlibDir@/*/*/*.cmxa
+OPT: @OCamlStdlibDir@/*/*/*.a
